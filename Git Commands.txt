@@ -1,0 +1,38 @@
+1. sudo apt install git - for ubuntu os
+2. git init
+3. git status
+4. git add filename
+5. git add.
+6. git commit -m "message"
+7. git checkout commitid
+8. git restore --staged filename
+9. git remote add origin <repository URL>
+10. git branch -m main
+11. git push origin main
+12. git push origin master
+13. git clone <repository URL>
+14. git pull origin master
+15. git log
+16. git revert <commitid>
+17. git branch
+18. git branch branchname
+19. git checkout branchname
+20. git checkout -b branchname
+21. git branch -d branchname
+22. git branch -m branchname
+23. git branch -m oldbranchname newbranchname
+24. git push origin branchname
+25. git clone repositorylink
+26. git clone -b branchname repositorylink
+27. git branch -r
+28. git stash --> it will take a backup of the files which is present in the staging area only.
+29. git stash -u  --> it will take the backup of the files which is present in the working directory & staging area both.
+30. git stash list
+31. git stash pop
+32. git log --oneline  --> This command will show all the commits that happened with their commit message
+33. git revert commitid
+34. git merge sourcebranchname
+35. git tag v1.0 commitid
+36. git tag -d v1.0
+37. git tag <versionnumber> commitid
+git push --tags
